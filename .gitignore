@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Secrets & local config — never commit real tokens or private server URLs
+.env
+.env.*
+config.json
+.meowkb/
+*.local.json
+
+# Editor / tooling
+.idea/
+.vscode/
+*.swp

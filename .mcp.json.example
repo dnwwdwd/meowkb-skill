@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "meowkb-knowledge-base": {
+      "type": "streamable-http",
+      "url": "https://meowkb.<your-box>.heiyu.space/mcp",
+      "headers": {
+        "Authorization": "Bearer <YOUR_MEOWKB_TOKEN>"
+      }
+    }
+  }
+}
